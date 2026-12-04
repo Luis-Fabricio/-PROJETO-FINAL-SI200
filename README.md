@@ -180,3 +180,4 @@ A duração média cresce: de **86 minutos** nos anos 1920 para **128,5 minutos*
 -Luana Gomes Santos- 31237
 -Luis Fabricio lima candido da silva-213602
 -Ryan De Souza De Sá Barreto - 257836
+- Lilia Cordeiro França-197102-

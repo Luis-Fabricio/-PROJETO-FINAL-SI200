@@ -1,3 +1,4 @@
+%%writefile main.py
 from leitor import carregar_catalogo
 from catalogo_service import CatalogoService
 

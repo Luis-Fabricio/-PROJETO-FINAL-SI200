@@ -77,15 +77,15 @@ Requisitos: Python 3.8 ou superior. Não é necessário instalar nenhuma bibliot
 
 1. Deixe todos os arquivos na mesma pasta.
 2. No terminal, dentro dessa pasta, execute:
-## OU ACESSO NO COLAB
-https://colab.research.google.com/drive/1IPD1p45f6cE2J-xbD80KL3h6PZ3t0YhA?usp=sharing
-
 
 ```bash
 python main.py
 ```
 
 (Em alguns sistemas, use `python3 main.py`.)
+
+## OU ACESSO NO COLAB
+https://colab.research.google.com/drive/1IPD1p45f6cE2J-xbD80KL3h6PZ3t0YhA?usp=sharing
 
 ### Menu
 

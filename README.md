@@ -4,6 +4,8 @@ Programa em Python que carrega um catálogo de filmes e séries a partir de um a
 
 Trabalho de Programação 2.
 
+##ACESSO AO VIDEO DEMONSTRAÇÃO DO PROJETO NO YOUTUBE https://youtu.be/Wt64B2-xRX8
+
 ## Estrutura do projeto
 
 | Arquivo | Responsabilidade |

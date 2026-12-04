@@ -95,9 +95,6 @@ python main.py
 
 O programa valida as entradas: letras no lugar de números, opções fora do menu e anos fora do intervalo são recusados com uma mensagem. Se o ano inicial for maior que o final, os valores são invertidos.
 
-### Versão em notebook
-
-O arquivo `cine_analytics.ipynb` roda no Google Colab e inclui gráficos para as perguntas de análise.
 
 ### Formato do CSV
 
@@ -173,9 +170,8 @@ A duração média cresce: de **86 minutos** nos anos 1920 para **128,5 minutos*
 - Cada título tem apenas um gênero cadastrado, o que limita a análise por gênero.
 - A base reúne títulos bem avaliados, então as notas variam pouco e os resultados não representam toda a produção audiovisual.
 
-## Divisão do trabalho
+## MEMBROS DO TRABALHO
 
-- **Membro 1:** modelagem e leitura (`titulo.py`, `leitor.py`)
-- **Membro 2:** consultas e estatísticas (`catalogo_service.py`)
-- **Membro 3:** interface e menu (`main.py`)
-- **Membro 4:** documentação, testes e análise (`README.md`, `test_catalogo.py`, roteiro do vídeo)
+-Luana Gomes Santos- 31237
+-Luis Fabricio lima candido da silva-213602
+-Ryan De Souza De Sá Barreto - 257836

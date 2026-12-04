@@ -1,4 +1,4 @@
-# Cine-Analytics
+# ANALISE FILMES/SERIES
 
 Programa em Python que carrega um catálogo de filmes e séries a partir de um arquivo CSV e permite fazer consultas, estatísticas e análises sobre notas, gêneros, anos, duração e bilheteria, por meio de um menu interativo no terminal.
 

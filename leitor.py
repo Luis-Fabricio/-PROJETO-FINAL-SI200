@@ -1,3 +1,4 @@
+%%writefile leitor.py
 import csv
 from titulo import Filme, Serie
 

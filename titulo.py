@@ -1,3 +1,4 @@
+%%writefile titulo.py
 class Titulo:
     def __init__(self, titulo: str, diretor: str, ano: int, genero: str, nota: float, nota_critica: int, bilheteria: float):
         self.titulo = titulo

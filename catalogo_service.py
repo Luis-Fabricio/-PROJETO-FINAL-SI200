@@ -1,3 +1,4 @@
+%%writefile catalogo_service.py
 import math
 from titulo import Titulo, Filme, Serie
 
